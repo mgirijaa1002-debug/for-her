@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For You 🤍</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: #f7f7fb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 600px;
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+h1 {
+    color: #6c7ae0;
+    font-weight: 500;
+}
+
+p {
+    color: #555;
+    line-height: 1.7;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #6c7ae0;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #5563c1;
+}
+
+/* hidden message */
+.message {
+    display: none;
+    margin-top: 25px;
+    animation: fade 1.5s ease;
+}
+
+/* photo gallery */
+.gallery {
+    margin-top: 25px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+@keyframes fade {
+    from {opacity:0; transform: translateY(10px);}
+    to {opacity:1; transform: translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Hey you 🤍</h1>
+
+<p>
+I made something small.<br>
+Not for any special day.<br>
+Just because you matter.
+</p>
+
+<button onclick="show()">open this</button>
+
+<div class="message" id="msg">
+
+<p>
+Life gets heavy sometimes.<br>
+You don’t always have to be strong.<br><br>
+
+Just remember, no matter what happens,<br>
+you always have me.<br><br>
+
+I’m on your side.<br>
+Always.
+</p>
+
+<div class="gallery">
+    <img src="photo1.jpg">
+    <img src="photo2.jpg">
+    <img src="photo3.jpg">
+    <img src="photo4.jpg">
+    <img src="photo5.jpg">
+    <img src="photo6.jpg">
+    <img src="photo7.jpg">
+    <img src="photo8.jpg">
+  
+</div>
+
+<p style="margin-top:20px;">
+— your built-in best friend 🤍
+</p>
+
+</div>
+
+</div>
+
+<script>
+function show() {
+    document.getElementById("msg").style.display = "block";
+}
+</script>
+
+</body>
+</html>
